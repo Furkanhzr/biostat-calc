@@ -1,0 +1,30 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer Circle -->
+  <circle cx="100" cy="100" r="90" fill="white" stroke="#0f6a75" stroke-width="6"/>
+
+  <!-- Heads -->
+  <circle cx="60" cy="70" r="15" fill="#0f6a75"/>
+  <circle cx="100" cy="60" r="17" fill="#0f6a75"/>
+  <circle cx="140" cy="70" r="15" fill="#0f6a75"/>
+
+  <!-- Left Body (more extended upward curve) -->
+  <path d="
+    M45 90
+    L75 90
+    L75 160
+    L68 160
+    A25 25 0 0 1 45 135
+    Z" fill="#0f6a75"/>
+
+  <!-- Middle Body -->
+  <rect x="85" y="85" width="30" height="75" fill="#0f6a75"/>
+
+  <!-- Right Body (more extended upward curve) -->
+  <path d="
+    M125 90
+    L155 90
+    L155 135
+    A25 25 0 0 1 132 160
+    L125 160
+    Z" fill="#0f6a75"/>
+</svg>
